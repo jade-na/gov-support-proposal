@@ -8,7 +8,7 @@
 
 **「gov-support-proposal를 이용한 바이브 정부지원사업 제안서 작성」**: 2026 초기창업패키지 공고로 가상 회사의 사업계획서를 처음부터 공식 한글 양식까지 만드는 과정입니다.
 
-- 발표자료: [docs/tutorial/slides.pdf](docs/tutorial/slides.pdf) (원본 [slides.md](docs/tutorial/slides.md), Marp)
+- 발표자료: [웹에서 보기](https://jade-na.github.io/gov-support-proposal/tutorial/slides.html) (화면 녹화가 움직임) · [PDF](docs/tutorial/slides.pdf) · 원본 [slides.md](docs/tutorial/slides.md) (Marp)
 - 영상: (영상 링크 추가 예정)
 - 완성 예시: [examples/말로일보](examples/말로일보/), 예시 회사 지식베이스 [examples/yeoul-kb](examples/yeoul-kb/)
 

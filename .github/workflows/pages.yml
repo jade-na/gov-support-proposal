@@ -1,0 +1,57 @@
+# 튜토리얼 발표자료(Marp)를 HTML로 만들어 GitHub Pages에 올린다.
+# slides.md 를 고쳐 main 에 push 하면 웹판이 자동으로 바뀐다.
+name: 발표자료 웹판
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Marp로 HTML 만들기
+        run: npx -y @marp-team/marp-cli@4 --html docs/tutorial/slides.md -o docs/tutorial/slides.html
+
+      - name: 첫 화면을 발표자료로 연결
+        run: |
+          cat > docs/index.html <<'EOF'
+          <!DOCTYPE html>
+          <meta charset="utf-8">
+          <meta http-equiv="refresh" content="0; url=tutorial/slides.html">
+          <title>gov-support-proposal 튜토리얼</title>
+          <a href="tutorial/slides.html">발표자료 열기</a>
+          EOF
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
