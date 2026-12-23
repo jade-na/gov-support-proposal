@@ -8,10 +8,21 @@
 
 **「gov-support-proposal를 이용한 바이브 정부지원사업 제안서 작성」**: 2026 초기창업패키지 공고로 가상 회사의 사업계획서를 처음부터 공식 한글 양식까지 만드는 과정입니다.
 
+### 소개 영상 (6분 46초)
+
+공고문에서 한글 양식까지 어떤 순서로 만들어지는지 설명합니다.
+
 <a href="https://youtu.be/a-0MNran2tY"><img src="docs/tutorial/images/youtube-video.jpg" alt="튜토리얼 영상: 사업계획서, 이제 말로 씁니다 (YouTube에서 보기)" width="720"></a>
 
+### 따라 하기 실습 영상 (10분 27초)
+
+내려받기와 설치부터 공고문 분석, 초안, 모의 심사, 공식 한글 양식까지 16단계를 실제 화면으로 따라 합니다. 단계별 바로 가기와 복사해서 쓰는 입력문은 유튜브 영상 설명에 있습니다.
+
+<a href="https://youtu.be/qKPsPd4Me5c"><img src="docs/tutorial/images/youtube-practice.jpg" alt="실습 영상: 사업계획서 따라 하기 실습 (YouTube에서 보기)" width="720"></a>
+
+### 자료
+
 - 발표자료: [웹에서 보기](https://jade-na.github.io/gov-support-proposal/tutorial/slides.html) (화면 녹화가 움직임) · [PDF](docs/tutorial/slides.pdf) · 원본 [slides.md](docs/tutorial/slides.md) (Marp)
-- 영상: [YouTube에서 보기](https://youtu.be/a-0MNran2tY) (6분 46초)
 - 완성 예시: [examples/말로일보](examples/말로일보/), 예시 회사 지식베이스 [examples/yeoul-kb](examples/yeoul-kb/)
 
 > 예시의 회사(여울솔루션)는 가상입니다. 사업자·팀·매출·인터뷰는 지어낸 값이고, 시장·경쟁·특허 정보는 출처가 있는 공개 자료입니다.
